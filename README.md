@@ -9,6 +9,31 @@ To prevent versioned mathematical formulas, simulation parameters, dated OSINT s
 | **Paper 3 (`v0.2` Draft)**<br>*CAES Mechanism Valuation and Stock-Flow Simulation* | **Quantitative Valuation & Macro Modeling Spec:** Formal micro-equations ($\text{MES}_{2022}$, $\varepsilon_{\text{human}}$, $\Phi_{\text{skill}}$, $\kappa_{\text{crowd}}$, $Y_{\text{AES}}$), the 5-channel 2025–2048 household stock-flow framework, and the `v0.2` dimensional/endogenous calibration roadmap. | [`Paper-3-Mechanism-Valuation-and-Stock-Flow-Simulation.md`](Paper-3-Mechanism-Valuation-and-Stock-Flow-Simulation.md) | [`.odt`](Paper%203%20-%20CAES%20Mechanism%20Valuation%20and%20Stock-Flow%20Simulation%20v0.2.odt) · [`.docx`](Paper%203%20-%20CAES%20Mechanism%20Valuation%20and%20Stock-Flow%20Simulation%20v0.2.docx) |
 | **Paper 4 (`v0.1` Skeleton)**<br>*Foundational Engines of Civilization* | **Historical & Institutional Study Skeleton:** How civilization turned seven elite monopolies (literacy, sanitation, energy, law, accounting, science, compute) into universal grids—and why leaving **capital formation** unfinished strands modern workers between Stone Age cash flow and sawed-off Guild walls. | [`Paper-4-Foundational-Engines-of-Civilization.md`](Paper-4-Foundational-Engines-of-Civilization.md) | [`.odt`](Paper%204%20-%20Foundational%20Engines%20of%20Civilization%20%28Skeleton%20v0.1%29.odt) · [`.docx`](Paper%204%20-%20Foundational%20Engines%20of%20Civilization%20%28Skeleton%20v0.1%29.docx) |
 
+## Publishing Switch (`exe.bot/research`)
+
+Which papers appear live on [`exe.bot/research`](https://exe.bot/research) is controlled by the root [`index.json`](index.json) manifest (fetched directly via GitHub Raw CDN with no app rebuild required).
+
+Each entry in `index.json` has a `"published"` boolean switch:
+
+```json
+{
+  "slug": "the-025-economy",
+  "path": "Paper-1-The-0.25-Economy-Foundational-Framework.md",
+  "published": true,
+  "order": 1,
+  "category": "CAES — Capital Formation",
+  "title": "The $0.25 Economy: Capital Formation as Infrastructure",
+  "date": "2026-08",
+  "summary": "...",
+  "tags": ["caes", "economics", "capital-formation", "infrastructure"]
+}
+```
+
+- **Turn a paper on:** Set `"published": true`, commit, and `git push` to `main`. It appears at `exe.bot/research/<slug>` once GitHub Raw's cache refreshes (~1–5 minutes, or immediately via the Research Viewer **Refresh** button).
+- **Hide a paper:** Set `"published": false` and push. Because `index.json` is present, the viewer never falls back to listing arbitrary `.md` files in the repo—only entries with `"published": true` (or omitted) are shown.
+- **Add a new paper:** Add the `.md` file to this repo, add an entry under `"posts"` in `index.json` with `"published": true`, and push.
+- **Note on visibility:** Because `raw.githubusercontent.com` serves from a public repository, `"published": false` only hides drafts from `exe.bot/research`; the raw `.md` files remain readable on GitHub.
+
 ## Rebuilding `.odt` and `.docx` Editions
 
 Run [`../artifacts/paper/build_split_papers.py`](../artifacts/paper/build_split_papers.py) to regenerate all three `.docx` and `.odt` files deterministically from the CAES document template. Historical monolithic drafts (`v0.8` and `v0.9`) remain preserved untouched in [`../artifacts/paper/`](../artifacts/paper/source-map.md).
