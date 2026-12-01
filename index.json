@@ -1,0 +1,48 @@
+{
+  "posts": [
+    {
+      "slug": "the-025-economy",
+      "path": "Paper-1-The-0.25-Economy-Foundational-Framework.md",
+      "published": true,
+      "order": 1,
+      "category": "CAES — Capital Formation",
+      "title": "The $0.25 Economy: Capital Formation as Infrastructure",
+      "date": "2026-08",
+      "summary": "A foundational specification for treating capital formation as public-grade economic infrastructure: enabling low-risk pathways from wage dependency to repeatable, ownable, and uncapped productive systems.",
+      "tags": ["caes", "economics", "capital-formation", "infrastructure"]
+    },
+    {
+      "slug": "osint-problem-mining",
+      "path": "Paper-2-OSINT-Problem-Mining-and-Application-Strategy.md",
+      "published": false,
+      "order": 2,
+      "category": "CAES — Capital Formation",
+      "title": "CAES Reference Implementation: Fractal Rails, OSINT Discovery & The $0.25 Lab",
+      "date": "2026-08",
+      "summary": "Fractal rail architecture, governance mechanisms, OSINT signal stack, AI problem mining, money graphs, and staged experiments.",
+      "tags": ["caes", "osint", "systems", "architecture"]
+    },
+    {
+      "slug": "mechanism-valuation",
+      "path": "Paper-3-Mechanism-Valuation-and-Stock-Flow-Simulation.md",
+      "published": false,
+      "order": 3,
+      "category": "CAES — Capital Formation",
+      "title": "CAES Mechanism Valuation and Stock-Flow Simulation",
+      "date": "2026-08",
+      "summary": "Formal micro-equations and the 5-channel 2025–2048 household stock-flow modeling specification.",
+      "tags": ["caes", "valuation", "simulation", "modeling"]
+    },
+    {
+      "slug": "foundational-engines-of-civilization",
+      "path": "Paper-4-Foundational-Engines-of-Civilization.md",
+      "published": false,
+      "order": 4,
+      "category": "CAES — Capital Formation",
+      "title": "Foundational Engines of Civilization",
+      "date": "2026-08",
+      "summary": "How civilization turned seven elite monopolies into universal grids—and why leaving capital formation unfinished strands modern workers.",
+      "tags": ["caes", "history", "institutions"]
+    }
+  ]
+}
